@@ -82,7 +82,7 @@ hostname -I
 Exemplo:
 
 ```
-192.168.18.46
+192.168.1.150
 ```
 
 Anote esse endereço.
@@ -110,13 +110,13 @@ Se o UFW estiver desabilitado, este passo pode ser ignorado.
 No computador Windows execute:
 
 ```powershell
-ssh usuario@192.168.18.46
+ssh usuario@192.168.1.150
 ```
 
 Exemplo:
 
 ```powershell
-ssh vieira@192.168.18.46
+ssh vieira@192.168.1.150
 ```
 
 Aceite a chave do servidor quando solicitado.
@@ -160,7 +160,7 @@ C:\Users\<usuario>\.ssh\
 Se o comando abaixo estiver disponível:
 
 ```powershell
-type $HOME\.ssh\id_ed25519.pub | ssh vieira@192.168.18.46 "mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys"
+type $HOME\.ssh\id_ed25519.pub | ssh vieira@192.168.1.150 "mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys"
 ```
 
 Caso prefira, copie manualmente o conteúdo do arquivo:
@@ -190,7 +190,7 @@ chmod 600 ~/.ssh/authorized_keys
 No Windows:
 
 ```powershell
-ssh vieira@192.168.18.46
+ssh vieira@192.168.1.150
 ```
 
 O login deverá ocorrer sem solicitar senha.
@@ -209,7 +209,7 @@ Conteúdo:
 
 ```text
 Host backend-lab
-    HostName 192.168.18.46
+    HostName 192.168.1.150
     User vieira
     IdentityFile C:\Users\<usuario>\.ssh\id_ed25519
 
